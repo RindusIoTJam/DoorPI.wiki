@@ -1,1 +1,1 @@
-A project of [rindus IOT Jam](https://iot.rindus.de), promoted by [rindus Technology S.L.](https://www.rindus.de/) - [Jobs at rindus](https://rindus-jobs.personio.de)
+A project of [rindus IOT Jam](https://iot.rindus.de), promoted by [rindus Technology S.L.](https://www.rindus.de/) :: rindus is [hiring](https://rindus-jobs.personio.de).
