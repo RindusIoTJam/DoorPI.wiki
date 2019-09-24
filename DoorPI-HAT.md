@@ -4,7 +4,7 @@ This is a little hardware interface that connects the RPi to a door entry system
 
 * ## DoorPI HAT for FERMAX Loft Basic Telephone
 
-  ### Rev. 1.0 of DoorPI HAT:
+  ### Rev. 1.0 and 1.1smd of DoorPI HAT:
 
   ![Rev. 1.0 of DoorPI HAT](https://iot.rindus.de/~acki/images/dpihff-v1.0-in-fermax-loft)
   ![Rev. 1.1smd of DoorPI HAT](https://iot.rindus.de/~acki/images/dpihff-v1.1smd-in-fermax-loft)
