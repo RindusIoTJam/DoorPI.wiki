@@ -7,6 +7,7 @@ This is a little hardware interface that connects the RPi to a door entry system
   ### Rev. 1.0 of DoorPI HAT:
 
   ![Rev. 1.0 of DoorPI HAT](https://iot.rindus.de/~acki/images/dpihff-v1.0-in-fermax-loft)
+  ![Rev. 1.1smd of DoorPI HAT](https://iot.rindus.de/~acki/images/dpihff-v1.1smd-in-fermax-loft)
 
   First prototype; RING detection working, door OPEN not
 
