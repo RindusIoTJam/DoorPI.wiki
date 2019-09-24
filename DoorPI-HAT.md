@@ -22,6 +22,9 @@ This is a little hardware interface that connects the RPi to a door entry system
   RING detection and door OPEN working; OPEN fires a RING to be suppressed by software.
   Circuit rev.1.1 See: https://easyeda.com/manfred.ackermann/doorpi-hat-for-fermax
 
+  One copper route got corrected on the SMD PCB but after testing the uncorrected PCB
+  it showed that the circuit was working as well.
+
   ### DoorPI HAT f. FERMAX v1.1 SMD PCB w/ JST-XH through hole connector
 
   ![](https://iot.rindus.de/~acki/images/pcb-jst-xh-v1.1.png)
